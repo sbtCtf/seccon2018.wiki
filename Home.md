@@ -12,9 +12,11 @@ https://docs.google.com/spreadsheets/d/1UrbzRZumy72eqITZGn_O3Jy-Ki9iCL0HHI1RzPft
 
 https://ctftime.org/
 
-## メインはGhostKingdom
-## pwnは準備がたりなかったので次回
-
+# GhostKingdom（メイン）
+## 問題
+http://ghostkingdom.pwn.seccon.jp/
+# writeUp
+https://techblog.securesky-tech.com/entry/2018/10/31/2
 
 
 # Needle in a haystack (Media, 319pts)
@@ -28,3 +30,6 @@ https://blog.yuu26.com/entry/20181028/1540706580
 
 # QR checker (Forensics)
 https://qiita.com/hideUW/items/2132ceedd4a8f7c57f25
+
+# pwnは準備がたりなかったので次回
+
