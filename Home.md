@@ -18,6 +18,8 @@ http://ghostkingdom.pwn.seccon.jp/
 # writeUp
 https://techblog.securesky-tech.com/entry/2018/10/31/2
 
+## bypass その他
+https://ja.wikipedia.org/wiki/IP%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9
 
 # Needle in a haystack (Media, 319pts)
 http://hakatashi.hatenadiary.com/entry/2018/10/28/211034
