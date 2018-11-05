@@ -11,3 +11,6 @@ olleydbg?
 
 # unzip
 https://blog.yuu26.com/entry/20181028/1540706580
+
+# QR checker (Forensics)
+https://qiita.com/hideUW/items/2132ceedd4a8f7c57f25
