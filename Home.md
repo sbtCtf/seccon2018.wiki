@@ -22,6 +22,7 @@ https://www.securesky-tech.com/column/naruhodo/07.html
 
 ## bypass その他
 https://ja.wikipedia.org/wiki/IP%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9
+https://qiita.com/yoya/items/2076c1f5137d4041e3aa  
 
 # Needle in a haystack (Media, 319pts)
 http://hakatashi.hatenadiary.com/entry/2018/10/28/211034
