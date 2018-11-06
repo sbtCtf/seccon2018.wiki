@@ -1,11 +1,11 @@
 Welcome to the seccon2018 wiki!
 
 # SECCON2018登録
-https://score-quals.seccon.jp/register
-Team Email
-  tap31415b@gmail.com
-Team Password
-  asdf1234
+https://score-quals.seccon.jp/register  
+Team Email  
+  tap31415b@gmail.com  
+Team Password  
+  asdf1234  
 
 # writeupまとめ
 https://docs.google.com/spreadsheets/d/1UrbzRZumy72eqITZGn_O3Jy-Ki9iCL0HHI1RzPftoX8/htmlview
