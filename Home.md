@@ -13,7 +13,7 @@ https://techblog.securesky-tech.com/entry/2018/10/31/2
 fiddler2  
 https://www.securesky-tech.com/column/naruhodo/07.html  
 
-- bypass その他  
+- IPアドレスの変わった表記  
 https://ja.wikipedia.org/wiki/IP%E3%82%A2%E3%83%89%E3%83%AC%E3%82%B9
 https://qiita.com/yoya/items/2076c1f5137d4041e3aa  
 
